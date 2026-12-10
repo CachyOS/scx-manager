@@ -41,17 +41,17 @@
     <message>
         <location filename="../src/schedext-window.ui" line="132"/>
         <source>Remove the user-defined flags from the scx_loader configuration and use its default flags instead</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить пользовательские флаги из конфигурации scx_loader и использовать флаги по умолчанию</translation>
     </message>
     <message>
         <location filename="../src/schedext-window.ui" line="135"/>
         <source>Use default options</source>
-        <translation type="unfinished"></translation>
+        <translation>Использовать параметры по умолчанию</translation>
     </message>
     <message>
         <location filename="../src/schedext-window.ui" line="186"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Отмена</translation>
     </message>
     <message>
         <location filename="../src/schedext-window.ui" line="193"/>
@@ -69,29 +69,31 @@
     <message>
         <location filename="../src/schedext-window-internal.cpp" line="123"/>
         <source>Cannot initialize scx_loader configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось инициализировать конфигурацию scx_loader</translation>
     </message>
     <message>
         <location filename="../src/schedext-window-internal.cpp" line="139"/>
         <source>Cannot get information from scx_loader!
 Is it working?
 This is needed for the app to work properly</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось получить сведения от scx_loader!
+Он запущен?
+Это необходимо для правильной работы приложения</translation>
     </message>
     <message>
         <location filename="../src/schedext-window-internal.cpp" line="215"/>
         <source>Cannot disable scx_loader</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось отключить scx_loader</translation>
     </message>
     <message>
         <location filename="../src/schedext-window-internal.cpp" line="239"/>
         <source>Cannot get scx flags from scx_loader configuration!</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось получить флаги scx из конфигурации scx_loader!</translation>
     </message>
     <message>
         <location filename="../src/schedext-window-internal.cpp" line="284"/>
         <source>Cannot set default scx scheduler with mode! Scheduler %1 with mode %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось задать планировщик scx по умолчанию с режимом! Планировщик %1, режим %2</translation>
     </message>
 </context>
 </TS>
