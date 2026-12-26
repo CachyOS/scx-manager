@@ -251,15 +251,17 @@ void SchedExtWindow::on_use_default_options_toggled(bool checked) noexcept {
 }
 
 void SchedExtWindow::on_sched_changed() noexcept {
-    const auto& scheduler = m_ui->schedext_combo_box->currentText();
+    const auto& scheduler = m_ui->schedext_combo_box->currentText().toStdString();
 
     // Show or hide the profile selection UI based on the selected scheduler
     //
     // NOTE: only some support different preset profiles at
     // the moment.
-    using namespace std::string_view_literals;
-    constexpr std::array supported_scheds{"scx_bpfland"sv, "scx_lavd"sv, "scx_p2dq"sv, "scx_tickless"sv, "scx_cosmos"sv};
-    if (std::ranges::any_of(supported_scheds, [&](auto&& supported_sched) { return supported_sched == scheduler; })) {
+    constexpr std::array profiles{scx::SchedMode::Gaming, scx::SchedMode::PowerSave, scx::SchedMode::LowLatency, scx::SchedMode::Server};
+    if (std::ranges::any_of(profiles, [&](auto&& profile) {
+            const auto& scx_flags = m_scx_config->scx_flags_for_mode(scheduler, profile);
+            return scx_flags && !scx_flags->empty();
+        })) {
         m_ui->scheduler_profile_select_label->setVisible(true);
         m_ui->schedext_profile_combo_box->setVisible(true);
     } else {
