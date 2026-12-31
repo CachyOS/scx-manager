@@ -292,9 +292,8 @@ impl Config {
         // change default scheduler and default scheduler mode
         self.set_scx_sched_with_mode(scx_sched.clone(), sched_mode.clone());
 
-        // change args for the scheduler with mode
-        // only if sched is not default for the mode
-        if sched_args != default_args {
+        // An empty list overrides the loader defaults we just restored.
+        if !use_default_flags && sched_args != default_args {
             self.set_scx_args(scx_sched, sched_mode, sched_args);
         }
 
